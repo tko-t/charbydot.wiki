@@ -1,5 +1,3 @@
-Welcome to the charbydot wiki!
-
 SlackのEmojiでの記述を補助するツールです。  
 めでたいとき、誰かがなにか達成したときなど、派手にEmojiで彩ろう。  
 草で草、犬でニャーンでも構いません。
